@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Paws &amp; Hearts Rescue</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Paws &amp; Hearts Rescue home">
+          <span class="brand-mark" aria-hidden="true">❤</span>
+          <span class="brand-name">Paws &amp; Hearts Rescue</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="getinvolved.html">Get Involved</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+
+          <a class="btn btn-primary btn-pill" href="contact.html">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <header class="section-head center">
+          <h1>Contact Us</h1>
+          <p>Send a message to learn more about adoption, fostering, volunteering, or donations.</p>
+        </header>
+
+        <div class="form-wrap">
+          <!-- =========================
+               FORM
+          ========================== -->
+          <form class="contact-form" action="#" method="post">
+            <!-- AI-assisted: Used ChatGPT to help with label/input structure -->
+            <div class="form-grid">
+              <!-- First + Last Name -->
+              <div class="field">
+                <label for="first-name">First Name</label>
+                <input
+                  id="first-name"
+                  name="first_name"
+                  type="text"
+                  autocomplete="given-name"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="last-name">Last Name</label>
+                <input
+                  id="last-name"
+                  name="last_name"
+                  type="text"
+                  autocomplete="family-name"
+                  required
+                />
+              </div>
+
+              <!-- Email + Phone -->
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="(555) 123-4567"
+                />
+              </div>
+
+              <!-- Topic -->
+              <div class="field field-full">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Choose one</option>
+                  <option value="adopt">Adoption</option>
+                  <option value="foster">Fostering</option>
+                  <option value="volunteer">Volunteering</option>
+                  <option value="donate">Donations</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="field field-full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+
+              <!-- Submit -->
+              <div class="field field-full">
+                <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- =========================
+               CONTACT ASIDE
+          ========================== -->
+          <!-- AI-assisted: Used ChatGPT to help with the base code -->
+          <aside class="contact-aside">
+            <h2>Rescue Office</h2>
+            <p class="muted">
+              123 Rescue Lane<br />
+              Compassion City, CA 90210
+            </p>
+            <p class="muted">
+              Phone: (555) 123-4567<br />
+              Email: info@pawsandhearts.org
+            </p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">❤</span>
+            <span class="brand-name">Paws &amp; Hearts</span>
+          </div>
+          <p class="footer-muted">Saving lives and creating forever families, one rescue at a time.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="index.html#donate">Donate</a></li>
+            <li><a href="getinvolved.html">Get Involved</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-muted-list">
+            <li>123 Rescue Lane</li>
+            <li>Compassion City, CA 90210</li>
+            <li>Phone: (555) 123-4567</li>
+            <li>Email: info@pawsandhearts.org</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Paws &amp; Hearts Rescue. All rights reserved. Every adoption saves a life.</p>
+      </div>
+    </footer>
+  </body>
+</html>
